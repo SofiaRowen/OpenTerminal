@@ -237,3 +237,10 @@ This project is not affiliated with, endorsed by, or sponsored by any of the dat
 **star the repo** ⭐ — it's the best way to support the project.
 
 </div>
+
+
+## 🧪 Test Framework
+Breaking changes may happen in minor versions before v1.0.
+Pin version for production usage.
+## 📄 License
+MIT
